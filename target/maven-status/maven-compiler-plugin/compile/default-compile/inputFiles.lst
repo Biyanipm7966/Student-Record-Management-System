@@ -1,0 +1,9 @@
+/Users/prathambiyani/Documents/GitHub/Student-Record-Management-System/src/main/java/com/srms/Main.java
+/Users/prathambiyani/Documents/GitHub/Student-Record-Management-System/src/main/java/com/srms/dao/CourseDAO.java
+/Users/prathambiyani/Documents/GitHub/Student-Record-Management-System/src/main/java/com/srms/dao/GradeDAO.java
+/Users/prathambiyani/Documents/GitHub/Student-Record-Management-System/src/main/java/com/srms/dao/StudentDAO.java
+/Users/prathambiyani/Documents/GitHub/Student-Record-Management-System/src/main/java/com/srms/db/DatabaseManager.java
+/Users/prathambiyani/Documents/GitHub/Student-Record-Management-System/src/main/java/com/srms/model/Course.java
+/Users/prathambiyani/Documents/GitHub/Student-Record-Management-System/src/main/java/com/srms/model/Grade.java
+/Users/prathambiyani/Documents/GitHub/Student-Record-Management-System/src/main/java/com/srms/model/Student.java
+/Users/prathambiyani/Documents/GitHub/Student-Record-Management-System/src/main/java/com/srms/ui/ConsoleMenu.java
